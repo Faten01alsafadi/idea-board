@@ -1,0 +1,31 @@
+/* CSS Module for Header */
+/* .container {
+  display: flex;
+  background-color: var(--main-color);
+  justify-content: space-between;
+  padding-inline: 40px;
+}
+img{
+    width: 70px;
+}
+ul{
+    display: flex;
+    justify-content: space-between;
+   
+    width: 30%;
+    list-style: none;
+
+}
+li a{
+    font-size: 32px;
+    color: var(--light-color);
+    text-decoration: none;
+} */
+.nav{
+    display: flex;
+    background-color: black;
+    gap: 20px;
+ }
+.lara {
+    color: aliceblue;
+ }
